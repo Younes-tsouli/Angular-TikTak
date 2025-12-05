@@ -1,0 +1,8 @@
+<div>
+  <h1 id="title">Chronomètre</h1>
+  <h1 id="chrono">{{affichage(heure)}}:{{affichage(minute)}}:{{affichage(seconde)}}</h1>
+  <button class="btn" id="start" (click)="start()" [disabled]="isRunning">Start</button>
+  <button class="btn" id="stop" (click)="stop()" [disabled]="!isRunning">Stop</button>
+  <button class="btn" id="reset" (click)="reset()">Reset</button>
+</div>
+

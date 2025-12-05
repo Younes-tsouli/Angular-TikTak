@@ -1,0 +1,56 @@
+body {
+
+}
+
+div {
+  position: absolute;
+  text-align: center;
+  border: 2px solid black;
+  align-items: center;
+}
+
+#title {
+  font-family: sans-serif;
+  text-align: center;
+  font-size: 3em;
+  color: darkgreen;
+  position: relative;
+}
+
+.btn {
+  border: none;
+  border-radius: 5px;
+  color: white;
+  padding: 16px;
+  text-decoration: none;
+  position: relative;
+}
+#start {
+  background-color: darkgreen;
+}
+#stop {
+  background-color: red;
+}
+#reset {
+  background-color: darkgray;
+}
+#start:hover {
+  background-color: green;
+}
+#stop:hover {
+  background-color: #ed6d6d;
+}
+#reset:hover {
+  background-color: lightgray;
+}
+.btn:hover {
+  background-color: black;
+  cursor: pointer;
+}
+
+#chrono {
+  font-family: sans-serif;
+  text-align: center;
+  font-size: 4em;
+  position: relative;
+}
